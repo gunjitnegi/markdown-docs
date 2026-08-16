@@ -1,0 +1,16 @@
+{
+  "name": "universal-md-viewer",
+  "version": "1.0.0",
+  "description": "Universal Markdown Viewer with Mermaid Support",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "dependencies": {
+    "mermaid": "^10.9.1",
+    "vitepress": "^1.2.3",
+    "vitepress-plugin-mermaid": "^2.0.16",
+    "vue": "^3.4.27"
+  }
+}
