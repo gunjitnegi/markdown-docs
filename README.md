@@ -43,3 +43,4 @@ Navigate to `http://localhost:5173` in your browser. The sidebar will automatica
 ## 🛠 Configuration
 * **Global Settings**: Edit `.vitepress/config.mjs` to change the site title, theme, and markdown parsing rules.
 * **Sidebar Logic**: Edit `.vitepress/sidebar.mjs` to customize how folders and files are sorted or formatted in the navigation.
+# markdown-docs
